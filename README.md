@@ -58,7 +58,7 @@ Tenho perfil analítico, voltado à identificação de falhas e melhoria contín
 
 ## 📊 Estatísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=joaofrangiotti\&show_icons=true\&theme=dark)
 
 ---
 
@@ -70,7 +70,7 @@ Atuar com desenvolvimento backend e qualidade de software, contribuindo com sist
 
 ## 📫 Contato
 
-* 💼 LinkedIn: (coloque aqui)
+* 💼 LinkedIn: www.linkedin.com/in/joão-lucas-frangiotti-9a373a297
 * 📧 Email: (opcional)
 
 ---
